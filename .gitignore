@@ -1,0 +1,16 @@
+/target
+
+# Arquivos de backup gerados pelo rustfmt
+**/*.rs.bk
+
+# Apenas para BIBLIOTECAS: ignore o Cargo.lock. 
+# Para APLICATIVOS (executáveis), remova a linha abaixo (mantenha o lock no Git).
+# Cargo.lock
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
+
+# --- Outros (Opcional) ---
+# Arquivos de depuração do Windows (MSVC)
+*.pdb
